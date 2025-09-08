@@ -18,4 +18,4 @@ export default defineConfig({
       'date-fns/_lib/format/longFormatters': 'date-fns/esm/_lib/format/longFormatters', '@mui/material': '@mui/material',
     },
   },  
-})
+});
